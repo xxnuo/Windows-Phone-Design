@@ -1,0 +1,41 @@
+Copyright & Archival Notice / 版权与归档声明
+
+1. Third-Party Materials / 第三方资料版权归属
+All original documents, PDFs, design guidelines, brand manuals, UI toolkits,
+blog posts, transcripts, icons, and sample code collected in this repository
+were gathered from publicly available online sources (including Microsoft
+official archives, Wayback Machine / Internet Archive, and public GitHub
+repositories).
+
+All copyrights, trademarks, and intellectual property rights in the original
+materials remain strictly the property of their respective original authors
+and rights holders (including but not limited to Microsoft Corporation, Nokia,
+Charles Petzold, Rob Miles, Arturo Toledo, Peter Torr, Jeff Wilcox, Mike
+Kruzeniski, Alfred Astort, Jensen Harris, Austin Andrews / Templarian, etc.).
+
+本仓库收录的所有原始文档、PDF、设计指南、品牌手册、UI 工具包、专栏正文、
+演讲实录、图标与示例代码均搜集自公开网络（包括微软官方归档、Wayback Machine
+互联网档案馆及公开 GitHub 仓库）。所有原始资料的著作权、商标权及其他知识产权
+均归原作者及原权利人所有。
+
+2. Purpose of This Repository / 仓库用途声明
+This repository is maintained solely as a non-commercial, educational, and
+historical reference archive for researchers, designers, and developers to
+study the Windows Phone and Metro design language. No ownership is claimed
+over any third-party content.
+
+本仓库仅用于非商业性的历史归档、学习研究与技术交流，旨在方便他人查阅
+Windows Phone 与 Metro 设计语言相关资料，不主张对任何第三方内容享有所有权。
+
+3. Takedown / Removal Requests / 版权移除联系
+If you are a copyright holder and believe any material in this repository
+should not be hosted here, please open an Issue or contact the repository
+maintainer, and the material will be removed promptly.
+
+如您是相关资料的权利人，认为本仓库中某项内容不宜公开收录，请提交 Issue 或联系
+仓库维护者，我们将在核实后第一时间移除。
+
+4. Original Index & Viewer Code / 仓库索引与阅读器代码
+The original index files (`README.md`, `README.html`) and organization scripts
+created specifically for this repository are provided under the MIT License
+for free reference and reuse.
